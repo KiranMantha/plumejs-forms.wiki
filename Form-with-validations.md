@@ -15,11 +15,20 @@ export class SampleForm {
   });
 
   submitForm(values: FormValues) {
-    console.log(values);
+    if (!this.form.valid) {
+      console.log(this.form.errors);
+    } else {
+      console.log(values);
+    }
   }
 
   render() {
     return html`
+       <pre>
+          <code>${
+             this.sheetForm.hasErrors ? JSON.stringify(Object.fromEntries(this.sheetForm.errors), null, 4) : null
+          }</code>
+        </pre>
        <form onsubmit=${(e) => { 
          this.form.handleSubmit(e, this.submitForm);
        }}>
