@@ -1,0 +1,1 @@
+Validations can be added to FormBuilder at ease. FormBuilder can accept built-in and custom validators.
