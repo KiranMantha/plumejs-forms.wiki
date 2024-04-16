@@ -1,1 +1,39 @@
 Validations can be added to FormBuilder at ease. FormBuilder can accept built-in and custom validators.
+
+
+```typescript
+import { Component, html } from '@plumejs/core';
+import { FormBuilder, FormValues, Validators } from '@plumejs/forms';
+
+@Component({
+  selector: 'app-sample-form'
+})
+export class SampleForm {
+  form = new FormBuilder({
+    name: ['', [Validators.required, Validators.min(3)]],
+    password: ['', [Validators.required, Validators.min(3), Validators.max(10), Validators.pattern(/^[a-z0-9](\.?[a-z0-9]){5,}@gmail\.com$/)]]
+  });
+
+  submitForm(values: FormValues) {
+    console.log(values);
+  }
+
+  render() {
+    return html`
+       <form onsubmit=${(e) => { 
+         this.form.handleSubmit(e, this.submitForm);
+       }}>
+         <div>
+           <label>Name</label>
+           <input type="text" ${this.form.register('name')}/>
+         </div>
+         <div>
+           <label>Password</label>
+           <input type="password" ${this.form.register('password')}/>
+         </div>
+         <button type='submit'>Submit</button>
+       </form>
+    `
+  }
+}
+```
