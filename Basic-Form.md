@@ -32,6 +32,9 @@ export class SampleForm {
          </div>
          <button type='submit'>Submit</button>
        </form>
+       <div>
+         <pre>${this.form.submitted ? JSON.stringify(this.form.value, null, 4) : null}</pre>
+       </div>
     `
   }
 }
