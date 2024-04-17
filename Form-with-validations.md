@@ -30,7 +30,7 @@ export class SampleForm {
           }</code>
         </pre>
        <form onsubmit=${(e) => { 
-         this.form.handleSubmit(e, this.submitForm);
+         this.form.handleSubmit(e, (values) => this.submitForm(values));
        }}>
          <div>
            <label>Name</label>
