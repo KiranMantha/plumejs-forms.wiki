@@ -13,7 +13,12 @@ export class SampleForm {
       { rule: Validators.required, message: 'Name is required' }, 
       { rule: Validators.min(3), message: 'Name should have minimum of 3 charecters' }
     ]],
-    password: ['', [Validators.required, Validators.min(3), Validators.max(10), Validators.pattern(/^[a-z0-9](\.?[a-z0-9]){5,}@gmail\.com$/)]]
+    password: ['', [
+      Validators.required, 
+      Validators.min(3), 
+      Validators.max(10), 
+      Validators.pattern(/^[a-z0-9](\.?[a-z0-9]){5,}@gmail\.com$/)
+    ]]
   });
 
   submitForm(values: FormValues) {
