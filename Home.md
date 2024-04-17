@@ -6,7 +6,7 @@
 
 1. Install forms package by running `npm i @plumejs/forms -s`
 2. This package exposes:
-   i. `FormBuilder` to create forms
-   ii. `Validators` for built-in validator functions
+- `FormBuilder` to create forms
+- `Validators` for built-in validator functions
 
 
