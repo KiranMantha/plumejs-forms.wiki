@@ -66,3 +66,5 @@ Ans. If we don't pass message and simply define the validator as `{ rule: Valida
 
 #### 2. What will be the error message that will display for password field in above example?
 Ans. For password field we define validators as simply an array of `ValidatorFn`. In such cases the `form.getControl(<control-name>).errorMessage` will display text `error`.
+
+This way of declaring error messages along with validators will save writing a lot of verbose logic to display error messages conditionally. Always the control errorMessage will have either empty string or the message related to that validator. This makes system to always display relevant error message automatically.
