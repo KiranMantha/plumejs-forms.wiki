@@ -1,4 +1,4 @@
-In previous example we saw how to provide validators to form controls. But we can also pass valildators in slightly different format to include errormessage for that validator as well. Please check below example:
+In [previous example](https://github.com/KiranMantha/plumejs-forms/wiki/Form-with-validations) we saw how to provide validators to form controls. But we can also pass valildators in slightly different format to include errormessage for that validator as well. Please check below example:
 
 ```typescript
 import { Component, html } from '@plumejs/core';
