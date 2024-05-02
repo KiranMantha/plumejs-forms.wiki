@@ -104,4 +104,13 @@ class SampleFormFieldArray {
     </div> `;
   }
 }
+
+@Component({
+  selector: 'app-root'
+})
+class App {
+  render() {
+    return `<app-sample-field-array></app-sample-field-array>`
+  }
+}
 ```
