@@ -3,3 +3,4 @@
 * [Form with validations](https://github.com/KiranMantha/plumejs-forms/wiki/Form-with-validations)
 * [Form with validations and message](https://github.com/KiranMantha/plumejs-forms/wiki/Form-with-validations-and-message)
 * [Form with pre‐populated values](https://github.com/KiranMantha/plumejs-forms/wiki/Form-with-pre%E2%80%90populated-values)
+* [Form with FieldArray](https://github.com/KiranMantha/plumejs-forms/wiki/Form-with-FieldArray)
